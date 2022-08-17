@@ -1,1 +1,1 @@
-Welcome to the Enterpreneur-Community wiki!
+Welcome to the Entrepreneur-Community wiki!
